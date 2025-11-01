@@ -1,122 +1,59 @@
 body {
-  font-family: "Inter", sans-serif;
-  background-color: #f8fafc;
-  color: #1e293b;
+  background: #1f1f2e;
+  color: white;
+  font-family: "Poppins", sans-serif;
   margin: 0;
   padding: 0;
 }
 
-h1 {
-  text-align: center;
-  color: #334155;
-  margin-top: 20px;
-}
-
-.board-container {
-  display: flex;
-  justify-content: space-between;
-  gap: 30px;
-  padding: 30px;
-}
-
-.task-board {
-  flex: 2;
-  background: white;
+.board {
   padding: 20px;
-  border-radius: 12px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
-.task-inputs {
+.create-form {
   display: flex;
-  flex-direction: column;
   gap: 10px;
+  margin-bottom: 20px;
 }
 
-.task-inputs input {
+.create-form input, .create-form button {
   padding: 10px;
-  border: 1px solid #cbd5e1;
-  border-radius: 8px;
-  font-size: 15px;
-}
-
-.task-inputs button {
-  background: #2563eb;
-  color: white;
+  border-radius: 6px;
   border: none;
-  padding: 10px;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: 0.2s;
 }
 
-.task-inputs button:hover {
-  background: #1d4ed8;
+.columns {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
 }
 
-.task-list {
-  margin-top: 20px;
+.column {
+  background: #2b2b3c;
+  flex: 1;
+  padding: 15px;
+  border-radius: 10px;
+  min-height: 400px;
 }
 
 .task-card {
-  background: #f1f5f9;
-  padding: 15px;
-  border-radius: 10px;
-  margin-bottom: 10px;
-  transition: 0.2s;
+  background: #3a3a4f;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
 }
 
-.task-card:hover {
-  transform: scale(1.02);
-  background: #e2e8f0;
-}
-
-.task-card h4 {
-  margin: 0;
-  color: #1e40af;
-}
-
-.task-card p {
-  color: #475569;
-  margin: 5px 0;
-}
-
-.task-card button {
-  margin-right: 10px;
-  background: #ef4444;
+.task-buttons button {
+  margin-right: 5px;
+  margin-top: 5px;
+  background: #4a4a68;
   color: white;
   border: none;
-  padding: 6px 12px;
-  border-radius: 6px;
+  border-radius: 5px;
+  padding: 6px 10px;
   cursor: pointer;
 }
 
-.task-card button:first-of-type {
-  background: #facc15;
-  color: #1e293b;
-}
-
-.activity-feed {
-  flex: 1;
-  background: white;
-  padding: 20px;
-  border-radius: 12px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-}
-
-.activity-feed h3 {
-  color: #334155;
-  border-bottom: 2px solid #e2e8f0;
-  padding-bottom: 10px;
-}
-
-.activity-feed ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.activity-feed li {
-  padding: 8px 0;
-  border-bottom: 1px solid #e2e8f0;
+.task-buttons .delete-btn {
+  background: #d9534f;
 }
